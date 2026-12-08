@@ -38,8 +38,6 @@ O ciclo completo, da ingestão à resposta citada: chunking com offsets verifica
   <img src="./assets/rag-bench-playground-dark.png" width="400" alt="O mesmo playground no tema escuro">
 </a>
 
-[![Tela de upload: um documento próprio medido nas oito configurações, com perguntas geradas e julgadas pelo modelo local](./assets/rag-bench-upload.png)](https://github.com/oinconquistado/rag-bench)
-
 **[Código](https://github.com/oinconquistado/rag-bench)**
 
 ### Aerovision Dronee
