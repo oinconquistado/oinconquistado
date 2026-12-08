@@ -25,6 +25,23 @@ Como implementar o fallback de uma busca de CEP com **circuit breaker**. Três A
 
 **[Ver a demo](https://cep-circuit-breaker.vercel.app)** · [Código](https://github.com/oinconquistado/cep-circuit-breaker)
 
+### rag-bench
+
+[![Uma pergunta sobre o Código de Defesa do Consumidor respondida no playground com um modelo local, a nota do juiz e os trechos recuperados](./assets/rag-bench-demo.gif)](https://github.com/oinconquistado/rag-bench)
+
+Uma régua para RAG. Não basta o chatbot responder: é preciso provar com número que a resposta veio do documento, que o trecho certo foi recuperado e qual configuração de chunking e top-k funciona melhor, sempre com intervalo de confiança.
+
+O ciclo completo, da ingestão à resposta citada: chunking com offsets verificado por teste de propriedade, embeddings locais (e5 multilíngue), **PostgreSQL + pgvector** com HNSW e geração com citação e abstenção. A avaliação mede recuperação sem modelo nenhum (por sobreposição de offsets), usa juízes LLM com saída validada por Pydantic, IC de 95% por bootstrap, comparação pareada que declara empate técnico quando é empate, e valida o próprio juiz contra rótulos humanos cegos (κ de Cohen). Roda com modelos locais no Ollama, sem chave, ou com qualquer API compatível com OpenAI. **Python**, **FastAPI**, mypy strict e Docker Compose.
+
+<a href="https://github.com/oinconquistado/rag-bench">
+  <img src="./assets/rag-bench-playground-light.png" width="400" alt="Playground no tema claro: a resposta sobre o direito de arrependimento cita o art. 49">
+  <img src="./assets/rag-bench-playground-dark.png" width="400" alt="O mesmo playground no tema escuro">
+</a>
+
+[![Tela de upload: um documento próprio medido nas oito configurações, com perguntas geradas e julgadas pelo modelo local](./assets/rag-bench-upload.png)](https://github.com/oinconquistado/rag-bench)
+
+**[Código](https://github.com/oinconquistado/rag-bench)**
+
 ### Aerovision Dronee
 
 Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers. Produto completo em produção: API em Go, site em SolidJS e app em Flutter publicado nas duas lojas.
