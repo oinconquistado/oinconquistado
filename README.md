@@ -33,12 +33,24 @@ Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers. 
 [![App Store](https://img.shields.io/badge/App%20Store-iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/br/app/aerovision-dronee/id6804424313)
 [![Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=br.aerovision.dronee)
 
-### Em produção
+[![Site do Aerovision Dronee: contrate pilotos de drone, fotógrafos e videomakers em minutos](./assets/aerovision-site.jpg)](https://www.aerovisiondronee.com.br)
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [Monitoring Kids](https://www.monitoringkids.com.br) | Plataforma de monitoramento e acompanhamento de crianças | Go · SolidJS · Flutter |
-| [Aerovision Dronee](https://www.aerovisiondronee.com.br) | Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers ([iOS](https://apps.apple.com/br/app/aerovision-dronee/id6804424313) · [Android](https://play.google.com/store/apps/details?id=br.aerovision.dronee)) | Go · SolidJS · Flutter |
+**App iOS**
+
+<a href="https://apps.apple.com/br/app/aerovision-dronee/id6804424313">
+  <img src="./assets/aerovision-ios-1.jpg" width="190" alt="Início: escolha do local do serviço no mapa">
+  <img src="./assets/aerovision-ios-2.jpg" width="190" alt="Escolha do tipo de profissional: piloto de drone, fotógrafo ou filmmaker">
+  <img src="./assets/aerovision-ios-3.jpg" width="190" alt="Escolha da duração com preço por hora">
+  <img src="./assets/aerovision-ios-4.jpg" width="190" alt="Histórico de pedidos">
+</a>
+
+**App Android**
+
+<a href="https://play.google.com/store/apps/details?id=br.aerovision.dronee">
+  <img src="./assets/aerovision-android-1.jpg" width="190" alt="Início: confirmação do local do serviço no mapa">
+  <img src="./assets/aerovision-android-2.jpg" width="190" alt="Procurando parceiro perto do local do serviço">
+  <img src="./assets/aerovision-android-3.jpg" width="190" alt="Conversas com os profissionais">
+</a>
 
 ## Stack
 
