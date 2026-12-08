@@ -15,12 +15,30 @@ Gosto da parte do sistema que não pode cair: pagamento, dado que precisa estar 
 - **Geoprocessamento**: mapas interativos com Leaflet e JavaScript orientado a objetos.
 - **Dados sob carga**: modelagem, otimização de queries e ataque a gargalos de performance em MySQL com grandes volumes.
 
+## Portfólio
+
+### CEP Circuit Breaker
+
+[![CEP Circuit Breaker: o OpenCEP está fora do ar com o circuito aberto, a busca pula o provedor sem tocar a rede e o ViaCEP responde pelo failover](./assets/cep-circuit-breaker.png)](https://cep-circuit-breaker.vercel.app)
+
+Como implementar o fallback de uma busca de CEP com **circuit breaker**. Três APIs públicas (OpenCEP, ViaCEP e BrasilAPI) fazem o papel de qualquer dependência externa: você derruba um provedor, vê o circuito abrir depois de falhas seguidas, a busca pular quem está fora sem tocar a rede e o próximo provedor responder pelo failover. Timeout, cota local e limite do servidor também podem ser ligados e desligados, com log de cada decisão. Roda inteiro no navegador.
+
+**[Ver a demo](https://cep-circuit-breaker.vercel.app)** · [Código](https://github.com/oinconquistado/cep-circuit-breaker)
+
+### Aerovision Dronee
+
+Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers. Produto completo em produção: API em Go, site em SolidJS e app em Flutter publicado nas duas lojas.
+
+[![Site](https://img.shields.io/badge/Site-aerovisiondronee.com.br-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.aerovisiondronee.com.br)
+[![App Store](https://img.shields.io/badge/App%20Store-iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/br/app/aerovision-dronee/id6804424313)
+[![Google Play](https://img.shields.io/badge/Google%20Play-Android-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=br.aerovision.dronee)
+
 ### Em produção
 
 | Projeto | O que é | Stack |
 |---|---|---|
 | [Monitoring Kids](https://www.monitoringkids.com.br) | Plataforma de monitoramento e acompanhamento de crianças | Go · SolidJS · Flutter |
-| [Aerovision Dronee](https://aerovisiondronee.com.br) | Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers | Go · SolidJS · Flutter |
+| [Aerovision Dronee](https://www.aerovisiondronee.com.br) | Marketplace que conecta clientes a pilotos de drone, fotógrafos e videomakers ([iOS](https://apps.apple.com/br/app/aerovision-dronee/id6804424313) · [Android](https://play.google.com/store/apps/details?id=br.aerovision.dronee)) | Go · SolidJS · Flutter |
 
 ## Stack
 
