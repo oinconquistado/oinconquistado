@@ -2,6 +2,8 @@
 
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ssneto88@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik00Ljk4IDMuNWEyLjUgMi41IDAgMSAxIDAgNSAyLjUgMi41IDAgMCAxIDAtNXpNMyA5aDR2MTJIM3pNOSA5aDMuOHYxLjdoLjA1Yy41My0xIDEuODQtMi4wNSAzLjc5LTIuMDUgNC4wNSAwIDQuOCAyLjY3IDQuOCA2LjEzVjIxaC00di01LjZjMC0xLjM0LS4wMy0zLjA2LTEuODYtMy4wNi0xLjg3IDAtMi4xNSAxLjQ2LTIuMTUgMi45NlYyMUg5eiIvPjwvc3ZnPg%3D%3D)](https://www.linkedin.com/in/ssneto)
+[![Site](https://img.shields.io/badge/Site-oinconquistado.github.io-242424?style=for-the-badge&logo=googlechrome&logoColor=white)](https://oinconquistado.github.io/)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-242424?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xNCAzdjRhMSAxIDAgMCAwIDEgMWg0Ii8%2BPHBhdGggZD0iTTE3IDIxaC0xMGEyIDIgMCAwIDEgLTIgLTJ2LTE0YTIgMiAwIDAgMSAyIC0yaDdsNSA1djExYTIgMiAwIDAgMSAtMiAyeiIvPjxwYXRoIGQ9Ik0xMiAxN3YtNiIvPjxwYXRoIGQ9Ik05LjUgMTQuNWwyLjUgMi41bDIuNSAtMi41Ii8%2BPC9zdmc%2B)](https://oinconquistado.github.io/assets/cv/curriculo-sebastiao-neto.pdf)
 
 Desenvolvedor full stack há mais de 5 anos, construindo e sustentando sistemas em produção. No back-end trabalho principalmente com **Node.js/TypeScript** e **Go**, com **Java + Spring Boot** como segunda base. No front uso **React** e **SolidJS**, e no mobile, **Flutter**.
 
